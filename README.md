@@ -6,8 +6,8 @@
 
 ## 🚀 Sobre Mí
 
-- 👨‍🔧 Analista programador titulado, futuro ingeniero informático y ex electricista industrial cambiando de rumbo
-- 💼 Trabajo en proyectos independientes de desarrollo web
+- 👨‍🔧 ingeniero informático y electricista industrial
+- 💼 Trabajo en proyectos independientes de desarrollo
 - 🧠 Me interesa especialmente el **desarrollo backend** y **desarrollo móvil**
 
 ## 🛠️ Tecnologías y Herramientas
